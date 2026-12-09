@@ -110,10 +110,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     # El contenedor oficial trae Node y los navegadores ya instalados: el runner no tiene que
-    # instalarlos en cada corrida.
+    # instalarlos en cada corrida. «--user 1001» es el usuario del runner de GitHub: Firefox no
+    # arranca como root con un HOME de otro usuario (guía de CI de Playwright, «Via Containers»).
     container:
       image: mcr.microsoft.com/playwright:v1.62.1-noble
-      options: --ipc=host
+      options: --ipc=host --user 1001
     strategy:
       fail-fast: false
       matrix:

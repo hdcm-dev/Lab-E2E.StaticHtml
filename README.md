@@ -175,5 +175,5 @@ $ scripts/e2e.sh npx playwright test
 ```
 
 Son 20 pruebas por cada una de las 4 configuraciones de navegador. Los workflows, en cambio, no se
-ejecutaron: se validó su sintaxis YAML, pero su comportamiento real solo puede comprobarse en
-GitHub Actions con el runner `i7infra-dev` disponible.
+ejecutaron: se validó su sintaxis YAML, y su comportamiento real se comprueba en GitHub Actions, en el runner
+de GitHub.
