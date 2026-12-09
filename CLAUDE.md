@@ -63,7 +63,8 @@ lo baja al terminar. Con `URL_BASE` definida no levanta nada y prueba contra esa
 `e2e.yml` es la única definición de cómo se corren las pruebas; `ci.yml` y
 `verificacion-entorno.yml` la invocan con distintas entradas. Al tocarlos:
 
-- Todos los jobs van con `runs-on: [self-hosted, i7infra-dev]`.
+- Todos los jobs van con `runs-on: ubuntu-latest` (runner de GitHub): el repositorio es público y no
+  corre en máquinas propias.
 - Los jobs que ejecutan Playwright corren en el contenedor
   `mcr.microsoft.com/playwright:v1.62.1-noble`. **Esa versión tiene que coincidir con la de
   `package.json`** (un paso de `e2e.yml` lo verifica y falla si divergen): al actualizar Playwright,

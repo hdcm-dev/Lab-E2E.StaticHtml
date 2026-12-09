@@ -161,7 +161,8 @@ Prueba de humo a pedido contra un entorno ya desplegado, reutilizando `e2e.yml` 
 
 ### Runner
 
-Los jobs corren en el runner autoalojado `runs-on: [self-hosted, i7infra-dev]`.
+Los jobs corren en el runner de GitHub, `runs-on: ubuntu-latest`. El repositorio es público, y un runner
+propio dejaría correr en una máquina propia el código de un pull request de terceros.
 
 ## Evidencia
 
